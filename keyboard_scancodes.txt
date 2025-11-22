@@ -1,0 +1,106 @@
+IBM PC Keyboard Scan Codes (Set 1)
+
+Key             Scan Code (Hex)
+--------------------------------
+ESC             01
+1               02
+2               03
+3               04
+4               05
+5               06
+6               07
+7               08
+8               09
+9               0A
+0               0B
+-               0C
+=               0D
+Backspace       0E
+Tab             0F
+Q               10
+W               11
+E               12
+R               13
+T               14
+Y               15
+U               16
+I               17
+O               18
+P               19
+[               1A
+]               1B
+Enter           1C
+Left Ctrl       1D
+A               1E
+S               1F
+D               20
+F               21
+G               22
+H               23
+J               24
+K               25
+L               26
+;               27
+'               28
+`               29
+Left Shift      2A
+\               2B
+Z               2C
+X               2D
+C               2E
+V               2F
+B               30
+N               31
+M               32
+,               33
+.               34
+/               35
+Right Shift     36
+* (Numpad)      37
+Left Alt        38
+Space           39
+Caps Lock       3A
+F1              3B
+F2              3C
+F3              3D
+F4              3E
+F5              3F
+F6              40
+F7              41
+F8              42
+F9              43
+F10             44
+Num Lock        45
+Scroll Lock     46
+Home (Numpad)   47
+Up (Numpad)     48
+PgUp (Numpad)   49
+- (Numpad)      4A
+Left (Numpad)   4B
+5 (Numpad)      4C
+Right (Numpad)  4D
++ (Numpad)      4E
+End (Numpad)    4F
+Down (Numpad)   50
+PgDn (Numpad)   51
+Ins (Numpad)    52
+Del (Numpad)    53
+F11             57
+F12             58
+
+Notes:
+- Break codes = make code + 80h (e.g. ESC release = 81h).
+- Extended keys (Right Ctrl, Right Alt, arrow cluster, etc.) use E0h prefix.
+
+
+Bitfields for keyboard shift flags:
+
+Bit(s)  Description     (Table 00582)
+7      Insert active
+6      CapsLock active
+5      NumLock active
+4      ScrollLock active
+3      Alt key pressed (either Alt on 101/102-key keyboards)
+2      Ctrl key pressed (either Ctrl on 101/102-key keyboards)
+1      left shift key pressed
+0      right shift key pressed

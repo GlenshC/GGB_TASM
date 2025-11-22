@@ -11,7 +11,7 @@
 ; B. EXAMPLE USAGE                                                              (Line  71)  ;
 ; C. TEMPLATE CODE                                                              (Line 116)  ;
 ; D. LIBARY FUNCTIONS                                                           (Line 156)  ;
-;                                                                                           ;
+;                                                                                           ;  
 ; ----------------------------------------------------------------------------------------- ;
 
 ; ----------------------------------------------------------------------------------------- ;
@@ -402,6 +402,8 @@ p_clear_scr PROC
     ret  
 p_clear_scr ENDP
 
+
+
 ; copies n bytes from src to dest
 ; params(w DEST, w SRC, w N_BYTES_TO_WRITE) -> void
 p_strcpy PROC
@@ -451,6 +453,30 @@ p_owcolor PROC
     f_popa
     ret 8
 p_owcolor ENDP
+
+; check for key events
+; zf -> 0 = no key, 1 = key available for reading
+p_key_check_event PROC
+    mov ah, 1h
+    int 16h
+    ret    
+p_key_check_event ENDP
+
+; reads and clear key event
+; () -> al: ascii, ah: scan_code
+p_key_read_event PROC
+    mov ah, 0h
+    int 16h
+    ret    
+p_key_read_event ENDP
+
+; returns shift flags
+; () -> al: shift_flags
+p_key_get_sflags PROC
+    mov ah, 2h
+    int 16h
+    ret
+p_key_get_sflags ENDP
 
 main:
     int 27h

@@ -1,0 +1,66 @@
+DOS OEM Code Page 437 — Selected Extended Symbols (Printable range)
+
+Arrows:
+  24  ↑
+  25  ↓
+  26  →
+  27  ←
+
+Shading / Blocks:
+  176 ░  Light shade
+  177 ▒  Medium shade
+  178 ▓  Dark shade
+  219 █  Full block
+  220 ▄  Lower half block
+  223 ▀  Upper half block
+  254 ■  Black square
+
+Single-line box drawing:
+  179 │  Vertical
+  196 ─  Horizontal
+  191 ┐  Top-right corner
+  192 └  Bottom-left corner
+  217 ┘  Bottom-right corner
+  218 ┌  Top-left corner
+  193 ┴  T-junction down
+  194 ┬  T-junction up
+  195 ├  T-junction right
+  180 ┤  T-junction left
+  197 ┼  Cross
+
+Double-line box drawing:
+  186 ║  Vertical
+  205 ═  Horizontal
+  187 ╗  Top-right corner
+  200 ╚  Bottom-left corner
+  188 ╝  Bottom-right corner
+  201 ╔  Top-left corner
+  202 ╩  T-junction down
+  203 ╦  T-junction up
+  204 ╠  T-junction right
+  185 ╣  T-junction left
+  206 ╬  Cross
+
+Mixed single/double:
+  176–178 ░▒▓ Shading (see above)
+  214 ╖  Top-right single to double
+  213 ╓  Top-left single to double
+  212 ╩  Double down (alt style)
+  211 ╫  Mixed cross
+  210 ╧  Mixed T down
+  209 ╤  Mixed T up
+  208 ╟  Mixed T right
+  207 ╢  Mixed T left
+  184 ╕  Top-right single
+  198 ╞  Left mixed
+  199 ╟  Left mixed (alt)
+
+Other useful symbols:
+  241 ±  Plus-minus
+  242 ≥  Greater-or-equal
+  243 ≤  Less-or-equal
+  246 ÷  Division
+  251 √  Square root
+  253 ≈  Approximately
+  250 ·  Middle dot
+  255 nbsp (non-breaking, often blank)
