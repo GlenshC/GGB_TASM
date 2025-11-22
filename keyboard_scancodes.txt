@@ -1,92 +1,91 @@
 IBM PC Keyboard Scan Codes (Set 1)
-
-Key             Scan Code (Hex)
---------------------------------
-ESC             01
-1               02
-2               03
-3               04
-4               05
-5               06
-6               07
-7               08
-8               09
-9               0A
-0               0B
--               0C
-=               0D
-Backspace       0E
-Tab             0F
-Q               10
-W               11
-E               12
-R               13
-T               14
-Y               15
-U               16
-I               17
-O               18
-P               19
-[               1A
-]               1B
-Enter           1C
-Left Ctrl       1D
-A               1E
-S               1F
-D               20
-F               21
-G               22
-H               23
-J               24
-K               25
-L               26
-;               27
-'               28
-`               29
-Left Shift      2A
-\               2B
-Z               2C
-X               2D
-C               2E
-V               2F
-B               30
-N               31
-M               32
-,               33
-.               34
-/               35
-Right Shift     36
-* (Numpad)      37
-Left Alt        38
-Space           39
-Caps Lock       3A
-F1              3B
-F2              3C
-F3              3D
-F4              3E
-F5              3F
-F6              40
-F7              41
-F8              42
-F9              43
-F10             44
-Num Lock        45
-Scroll Lock     46
-Home (Numpad)   47
-Up (Numpad)     48
-PgUp (Numpad)   49
-- (Numpad)      4A
-Left (Numpad)   4B
-5 (Numpad)      4C
-Right (Numpad)  4D
-+ (Numpad)      4E
-End (Numpad)    4F
-Down (Numpad)   50
-PgDn (Numpad)   51
-Ins (Numpad)    52
-Del (Numpad)    53
-F11             57
-F12             58
+Key             Scan Code (Hex)   ASCII (Hex)
+---------------------------------------------
+ESC             01                1B
+1               02                31
+2               03                32
+3               04                33
+4               05                34
+5               06                35
+6               07                36
+7               08                37
+8               09                38
+9               0A                39
+0               0B                30
+-               0C                2D
+=               0D                3D
+Backspace       0E                08
+Tab             0F                09
+Q               10                51
+W               11                57
+E               12                45
+R               13                52
+T               14                54
+Y               15                59
+U               16                55
+I               17                49
+O               18                4F
+P               19                50
+[               1A                5B
+]               1B                5D
+Enter           1C                0D
+Left Ctrl       1D                 0
+A               1E                41
+S               1F                53
+D               20                44
+F               21                46
+G               22                47
+H               23                48
+J               24                4A
+K               25                4B
+L               26                4C
+;               27                3B
+'               28                27
+`               29                60
+Left Shift      2A                 0
+\               2B                5C
+Z               2C                5A
+X               2D                58
+C               2E                43
+V               2F                56
+B               30                42
+N               31                4E
+M               32                4D
+,               33                2C
+.               34                2E
+/               35                2F
+Right Shift     36                 0
+* (Numpad)      37                2A
+Left Alt        38                 0
+Space           39                20
+Caps Lock       3A                 0
+F1              3B                 0
+F2              3C                 0
+F3              3D                 0
+F4              3E                 0
+F5              3F                 0
+F6              40                 0
+F7              41                 0
+F8              42                 0
+F9              43                 0
+F10             44                 0
+Num Lock        45                 0
+Scroll Lock     46                 0
+Home (Numpad)   47                 0
+Up (Numpad)     48                 0
+PgUp (Numpad)   49                 0
+- (Numpad)      4A                2D
+Left (Numpad)   4B                 0
+5 (Numpad)      4C                35
+Right (Numpad)  4D                 0
++ (Numpad)      4E                2B
+End (Numpad)    4F                 0
+Down (Numpad)   50                 0
+PgDn (Numpad)   51                 0
+Ins (Numpad)    52                 0
+Del (Numpad)    53                 0
+F11             57                 0
+F12             58                 0
 
 Notes:
 - Break codes = make code + 80h (e.g. ESC release = 81h).

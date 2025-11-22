@@ -227,7 +227,7 @@ f_strcpy MACRO dest, src, n
     push dest
     push src
     push n
-    call p_owstr
+    call p_strcpy
 ENDM
 
 ; macro for p_atoi
