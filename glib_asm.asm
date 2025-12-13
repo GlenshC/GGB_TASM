@@ -293,13 +293,18 @@ ENDM
 ; FUNCTIONS ------------------------------
 
 ; converts integers to byte array
-; params(w IntNumber, w* Buffer, w* out_size) -> void
+; params(w IntNumber, w* Buffer)
+; inputs:   ax = number to convert
+;           dx = pointer to buffer to store the converted
+; return    cx = contains how many bytes was written to buffer
 p_itoa PROC
-    f_pusha
-    mov bp, sp
-    mov ax, [bp+18]
-    mov si, ax
-    mov ax, [bp+20] ; IntNumber
+    push ax 
+    push bx ;0
+    push si ;4
+    push di ;6
+    push dx ;2
+
+    mov si, dx ; buffer
 
 itoa_conv_loop:
     xor dx, dx
@@ -312,14 +317,15 @@ itoa_conv_loop:
 
     cmp ax, 0
     jg itoa_conv_loop
-
-    mov bx, si
-    sub bx, [bp+18]
-    mov [bp+16], bx
+itoa_conv_endloop:
+    mov cx, si
+    pop dx
+    push dx
+    sub cx, dx ; cx has the count
 
     mov byte ptr [si], '$'
     dec si
-    mov di, [bp+18]
+    mov di, dx
 itoa_reverse_str:
     mov ah, [di]
     mov al, [si]
@@ -334,22 +340,24 @@ itoa_reverse_str:
     cmp di, si
     jl itoa_reverse_str
 itoa_conv_done:
-    
-    f_popa
-    ret 6
+    pop dx ;2
+    pop di ;6
+    pop si ;4
+    pop bx ;0
+    pop ax 
+    ret
 p_itoa ENDP
 
 ; converts byte array to number
 ; value returned to register ax
-; params (w* buffer) -> ax
+; inputs:  dx: pointer to buffer
+; returns: ax: the converted number
 p_atoi PROC
-    push dx ; 6
+    push dx
     push cx ; 4
     push si ; 2
-    push bp ; 0 
 
-    mov bp, sp
-    mov si, [bp+10]
+    mov si, dx
     mov dx, 0
 
 atoi_conv_loop:
@@ -374,11 +382,10 @@ atoi_conv_loop:
 atoi_conv_done:
     mov ax, dx
     
-    pop bp
     pop si
     pop cx 
     pop dx
-    ret 2
+    ret
 p_atoi ENDP
 
 ; clears src with color
@@ -417,13 +424,42 @@ p_strcpy PROC
 
     p_owstr_OVERWRITE:
         mov al, [si]
+        cmp al, '$'
+        je label_strcpy_end
         mov [di], al
         inc si
         inc di
     loop p_owstr_OVERWRITE
+label_strcpy_end:
     f_popa
     ret 6
 p_strcpy ENDP
+
+
+; inputs:   di = pointer to destination buffer
+;           si = pointer to source buffer
+;           n  = number of elements to copy
+p_strncpy_s PROC
+    push ax 
+    push si 
+    push di 
+    push cx 
+    ; cx = n
+    p_owstr_OVERWRITE:
+        mov al, [si] ; si = src
+        cmp al, '$'
+        je label_strncpy_end
+        mov [di], al ; di = dest
+        inc si
+        inc di
+    loop p_owstr_OVERWRITE
+label_strncpy_end:
+    pop cx
+    pop di 
+    pop si 
+    pop ax 
+    ret 6
+p_strncpy_s ENDP
 
 ; overwrites the video buffer colors
 ; params(w ROW, w COL, w COUNT, w COLOR) -> void

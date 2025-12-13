@@ -1,0 +1,50 @@
+Apple,120,Fruit
+Banana,60,Fruit
+Orange,90,Fruit
+Grapes,150,Fruit
+Watermelon,300,Fruit
+Pineapple,250,Fruit
+Mango,200,Fruit
+Strawberry,180,Fruit
+Blueberry,220,Fruit
+Avocado,160,Fruit
+Tomato,50,Vegetable
+Potato,40,Vegetable
+Carrot,45,Vegetable
+Onion,55,Vegetable
+Garlic,30,Vegetable
+Spinach,70,Vegetable
+Broccoli,130,Vegetable
+Cabbage,60,Vegetable
+Bell Pepper,110,Vegetable
+Cucumber,45,Vegetable
+Chicken Breast,180,Meat
+Pork Chop,220,Meat
+Beef Steak,450,Meat
+Ground Beef,300,Meat
+Bacon,260,Meat
+Ham,200,Meat
+Sausage,150,Meat
+Eggs (Dozen),120,Dairy
+Milk (1L),90,Dairy
+Cheddar Cheese,180,Dairy
+Butter,160,Dairy
+Yogurt,70,Dairy
+Cream Cheese,140,Dairy
+Rice (1kg),60,Grain
+Bread Loaf,55,Grain
+Pasta,80,Grain
+Oats,75,Grain
+Cereal,130,Grain
+Burger,150,FastFood
+Pizza Slice,120,FastFood
+Hotdog,90,FastFood
+French Fries,70,FastFood
+Fried Chicken,160,FastFood
+Chocolate Bar,50,Snack
+Cookies,65,Snack
+Chips,70,Snack
+Popcorn,55,Snack
+Ice Cream,90,Snack
+Coffee Beans,300,Drink
+Green Tea,180,Drink
